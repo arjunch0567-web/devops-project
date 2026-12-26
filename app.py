@@ -1,5 +1,10 @@
 print("Welcome to the  DevOps Git Learning")
-arjun
-# Learning Git diff command
 print("This is my first Git project")
+def login():
+    username = input("Enter username: ")
+    password = input("Enter password: ")
+
+    print("Login successful")
+
+login()
 
